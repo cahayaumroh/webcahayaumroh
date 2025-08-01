@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <ul class="sidebar">
+            <li><a href="" style="margin-top: 5px;"><img src="assets/logo.PNG" alt="" class="logo">CAHAYA UMROH</a></li>
+            <li onclick= hideSidebar()><a href=""><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#11111"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+            <li><a href="beranda.html">Beranda</a></li>
+            <li><a href="Profil.html">Profil</a></li>
+            <li><a href="layanan.html">Layanan</a></li>
+            <li><a href="Artikel.html">Artikel</a></li>
+            <li><a href="galeri.html">Galeri</a></li>    
+            <li><a href="contact.html">Contact</a></li>
+           
+        </ul>
+        <div class="logo-brand">
+            <img src="assets/logo.PNG" alt="" class=" logo">
+         <ul>
+            <li><a href="beranda.html">CAHAYA UMROH</a></li>
+            <li class="hideOnMobile"><a href="beranda.html">Beranda</a></li>
+            <li class="hideOnMobile"><a href="Profil.html">Profil</a></li>
+            <li class="hideOnMobile"><a href="layanan.html">Layanan</a></li>
+            <li class="hideOnMobile"><a href="Artikel.html">Artikel</a></li>
+            <li class="hideOnMobile"><a href="galeri.html">Galeri</a></li>    
+            <li class="hideOnMobile"><a href="contact.html">Contact</a></li>
+            <li class="menubutton" onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26px" viewBox="0 -960 960 960" width="26px" fill="#af910a"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+        </ul>
+        </div>
+    </nav>
+
+     <!--top btn-->
+    <button onclick="scrollToTop()" id="scrollTopBtn" title="Kembali ke atas">⇧</button>
+    <!--end-->
+
+    <div class="con-artikel">
+        <h1>Memahami Tahallul dalam Haji dan Umrah: Pengertian dan Jenis-Jenisnya</h1>
+            <img src="assets/opening.jpg" alt="" class="images-artikel">
+        <div class="text-artikel">
+        <p>
+          Tahallul Ibadah haji adalah salah satu rukun Islam, tepatnya rukun Islam yang kelima.
+           Artinya, ibadah haji wajib dilakukan oleh umat Islam yang mampu melaksanakannya.
+           Mampu di sini artinya mampu secara materi atau finansial serta mampu secara fisik.
+        </p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class=" container">
+            <div class="row">
+                <div class="footer-col">
+                    <h4>Tentang Kami</h4>
+                    <ul>
+                        <li><a href="#">default</a></li>
+                        <li><a href="#">default</a></li>
+                        <li><a href="#">default</a></li>
+                        <li><a href="#">default</a></li>
+                        <li><a href="#">default</a></li>
+                        <li><a href="#">default</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Butuh Bantuan</h4>
+                    <ul>
+                       <li><a href="#">default</a></li>
+                        <li><a href="#">default</a></li>
+                        <li><a href="#">default</a></li>
+                        <li><a href="#">default</a></li>
+                        <li><a href="#">default</a></li>
+                        <li><a href="#">default</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Sosial Media</h4>
+                    <div class="sosmed">
+                        <a href="https://www.facebook.com/share/19SZRo8dgH/"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/cahayaumrohjambi_?igsh=b3o1ZGJlNjZzc3Bz"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.youtube.com/@cahayaumrohtourandtravel"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Alamat</h4>
+                     <ul class="box">
+                     <li><a href="https://maps.app.goo.gl/zatC8ikgUUoLtAJu9?g_st=ic" target="_blank">Jl. Halmahera No.20, Kebun Handil,<br> Kec. Jelutung, Kota Jambi, 36129<img src="assets/lokasi-cahaya-umroh.png" alt="Peta Lokasi" class="location-image"></a></li>
+                     </ul>
+                </div> 
+            </div>
+        </div>
+    </footer>
+    <div class="bot-details">
+            <ul>
+                <li><a href="https://www.instagram.com/rezaalano21/">(◐ω◑ )</a></li>
+            </ul>
+            </div>
+
+
+   <script src='https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.5/swiper-bundle.min.js'></script><script  src="./script.js"></script>
+   <script>
+        function showSidebar(){
+            const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'flex'
+        }
+        function hideSidebar(){
+             const sidebar = document.querySelector('.sidebar')
+            sidebar.style.display = 'none'
+        }
+    </script>
+</body>
+</html>
